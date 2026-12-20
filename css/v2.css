@@ -4,7 +4,7 @@
    ========================================================================== */
 
 /* ---------- شريط التنقل بخمس تابات، والأذكار في الوسط ---------- */
-.tabbar--five { height: calc(var(--tabbar-h) + 14px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); }
+.tabbar--five { height: calc(var(--tabbar-h) + 14px + max(0px, var(--safe-area-bottom))); padding-bottom: max(0px, var(--safe-area-bottom)); }
 .tab--mid { position: relative; top: -14px; }
 .tab--mid .tab__disc {
   display: grid; place-items: center;
@@ -23,7 +23,7 @@
 .home { margin: 0; min-width: 0; }
 .home-top {
   position: relative;
-  padding: 14px var(--app-gutter) 34px;
+  padding: max(14px, var(--app-safe-top)) var(--app-gutter) 34px;
   background:
     linear-gradient(180deg, rgba(6, 26, 20, 0.55) 0%, rgba(6, 26, 20, 0.2) 40%, rgba(6, 26, 20, 0.96) 100%),
     url('../assets/art/bg-night.jpg') center 62% / cover no-repeat,
@@ -419,6 +419,7 @@
 .about-top > div > svg { width: 26px; height: 26px; }
 .about-top .about-logo img { width: 76%; height: auto; }
 
+.brand-top { padding-top: max(10px, var(--app-safe-top)); }
 /* ---------- الأقسام: حجم الأيقونات ---------- */
 .secrow > svg { width: 16px; height: 16px; flex: none; color: var(--muted); }
 .secrow__ic svg { width: 18px; height: 18px; }
