@@ -377,7 +377,7 @@
 .secrow__soon { font-size: 9.5px; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 1px 7px; }
 
 /* ---------- عن التطبيق ---------- */
-.about-top { text-align: center; padding: 8px 0 4px; }
+.about-top { text-align: center; padding: 16px 0 4px; }
 .about-logo { width: 104px; height: 104px; border-radius: 50%; background: #fff; display: grid; place-items: center; margin: 0 auto; box-shadow: 0 14px 30px -18px rgba(10, 53, 39, 0.6); overflow: hidden; }
 .about-logo img { width: 82%; }
 .about-name { font-family: var(--brand); font-size: 24px; font-weight: 700; margin-top: 10px; }

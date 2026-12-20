@@ -20,7 +20,7 @@ export async function fetchCurrentVersion() {
   }
 }
 
-const RIGHTS = `تطوير وتصميم: ABO FARES © ٢٠٢٦ أسامة إبراهيم عبدالحكيم — جميع حقوق الملكية الفكرية لتطبيق «المسلم» محفوظة: الكود والتصميم والهوية والمحتوى الأصلي مملوك لصاحبه فقط والمشار إليه أسامة إبراهيم عبدالحكيم، وضُع هذا التطبيق صدقة جارية مجانية لوجه الله تعالى، بلا إعلانات. يُسمح بالنشر والمشاركة المجانية، ويُمنع البيع أو الاستغلال التجاري أو نسبة العمل إلى غير صاحبه. تقبّلها الله منا ومن عاوننا على نشرها.`;
+const RIGHTS = `تطوير وتصميم: أسامة إبراهيم عبدالحكيم <bdi dir="ltr">ABO FARES © ٢٠٢٦</bdi> — جميع حقوق الملكية الفكرية لتطبيق «المسلم» محفوظة: الكود والتصميم والهوية والمحتوى الأصلي مملوك لصاحبه فقط والمشار إليه أسامة إبراهيم عبدالحكيم، وضُع هذا التطبيق صدقة جارية مجانية لوجه الله تعالى، بلا إعلانات. يُسمح بالنشر والمشاركة المجانية، ويُمنع البيع أو الاستغلال التجاري أو نسبة العمل إلى غير صاحبه. تقبّلها الله منا ومن عاوننا على نشرها.`;
 
 export async function mount(root, params, ctx) {
   root.innerHTML = `
@@ -32,22 +32,22 @@ export async function mount(root, params, ctx) {
     </header>
 
     <div class="about-top">
-      <div style="display:grid;place-items:center;color:var(--gold);margin-bottom:-10px">${icon('crown')}</div>
+      <div style="display:grid;place-items:center;color:var(--gold);margin-bottom:0">${icon('crown')}</div>
       <div class="about-logo"><img src="${LOGO}" alt="المسلم"></div>
       <div class="about-name">المسلم</div>
-      <div class="about-sub">AL MUSLIM • ABO FARES</div>
+      <div class="about-sub"><bdi dir="ltr">AL MUSLIM • ABO FARES</bdi></div>
     </div>
 
-    <div class="about-card" style="margin-top:18px">${RIGHTS}</div>
+    <div class="about-card" dir="rtl" style="margin-top:18px">${RIGHTS}</div>
 
-    <a class="btn btn--ghost" href="https://almuslim-app.github.io/al-muslim-app/" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;width:100%;margin-top:12px;text-decoration:none">نسخة الأندرويد — تحميل APK</a>
+    <a class="btn btn--ghost" href="https://almuslim-app.github.io/al-muslim-app/" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;width:100%;margin-top:12px;text-decoration:none">نسخة الأندرويد — تحميل <bdi dir="ltr">APK</bdi></a>
 
     <div class="about-acts">
       <button data-yt>${icon('youtube')}يوتيوب</button>
       <button data-fb>${icon('facebook')}فيسبوك</button>
     </div>
 
-    <div class="about-ver">نسخة من تطبيق المسلم، والتطبيق يشمل جميع المميزات وأكثر بداخله. اكتشف تطبيق المسلم ☪️<br>الإصدار الحالي v<span data-current-version>${VERSION}</span><br>نسخة الويب — المحتوى من 1.0.17</div>
+    <div class="about-ver" dir="rtl">نسخة من تطبيق المسلم، والتطبيق يشمل جميع المميزات وأكثر بداخله. اكتشف تطبيق المسلم ☪️<br>الإصدار الحالي <bdi dir="ltr">v<span data-current-version>${VERSION}</span></bdi><br>نسخة الويب — المحتوى من <bdi dir="ltr">1.0.17</bdi></div>
     <button class="btn btn--ghost" data-update style="width:100%;margin-top:10px">فحص الإصدار والتحديث</button>
   </div>`;
 
@@ -56,7 +56,7 @@ export async function mount(root, params, ctx) {
   root.querySelector('[data-fb]').addEventListener('click', () => toast('لم يُضف رابط الصفحة بعد'));
   const currentVersion = { value: VERSION };
   root.querySelector('[data-update]').addEventListener('click', () =>
-    toast(`أنت على الإصدار v${currentVersion.value} — أحدث إصدار منشور`)
+    toast(`أنت على الإصدار \u2066v${currentVersion.value}\u2069 — أحدث إصدار منشور`)
   );
 
   fetchCurrentVersion().then((version) => {

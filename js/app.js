@@ -187,6 +187,7 @@ async function render() {
     const result = await mountFn(root, match.params, ctx);
     active = result || null;
     if (active && typeof active.tick === 'function') active.tick(new Date());
+    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   } catch (err) {
     console.error(err);
     root.innerHTML = `
@@ -319,4 +320,5 @@ function boot() {
   }
 }
 
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 boot();
