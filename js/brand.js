@@ -105,7 +105,7 @@ export const SECTION_LIST = [
   { id: 'tafsir', label: 'القرآن والتفسير', desc: 'نص المصحف مع التفسير الميسّر لكل آية، وبحث في التفسير.', img: 'icon-hikma.jpg', route: '/tafsir' },
   { id: 'fiqh', label: 'الفقه', desc: 'أحكام الطهارة والصلاة والصيام والزكاة والمعاملات.', img: 'icon-fiqh.jpg', route: '/fiqh' },
   { id: 'bank', label: 'بنك معلومات المسلم', desc: 'كتب الحديث الستة كاملة بأبوابها، وبحث في نص كل كتاب.', img: 'icon-hikma.jpg', route: '/hadith' },
-  { id: 'radio', label: 'إذاعة القرآن الكريم', desc: 'تلاوات مرتّلة للقرآن الكريم.', img: 'icon-quiz.jpg', route: '/soon/radio' },
+  { id: 'radio', label: 'إذاعة القرآن الكريم', desc: 'بث مباشر من محطات القرآن الكريم.', icon: 'radio', route: '/radio' },
   { id: 'riyad', label: 'رياض الصالحين', desc: 'أحاديث مختارة من كتاب رياض الصالحين للإمام النووي.', img: 'icon-hikma.jpg', route: '/riyad' },
   { id: 'library', label: 'المكتبة الإسلامية', desc: 'كتب إسلامية للقراءة داخل التطبيق.', icon: 'library', route: '/soon/library' },
   { id: 'hajj', label: 'دليل الحج والعمرة', desc: 'مناسك الحج والعمرة خطوة بخطوة.', icon: 'kaaba', route: '/soon/hajj' },

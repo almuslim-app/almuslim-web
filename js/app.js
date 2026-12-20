@@ -59,6 +59,7 @@ const ROUTES = [
   { re: /^\/breathe\/?$/, mod: Breathe, tab: 'home' },
   { re: /^\/about\/?$/, mod: About, tab: null },
   { re: /^\/radio\/?$/, mod: Radio, tab: null },
+  { re: /^\/soon\/radio\/?$/, mod: Radio, tab: null },
   { re: /^\/sections\/?$/, mod: Sections, tab: null },
   { re: /^\/quran\/?$/, mod: Quran, tab: 'quran' },
   { re: /^\/quran\/(\d+)(?:\/(\d+))?\/?$/, mod: Quran, fn: 'mountReader', tab: 'quran', params: ['surah', 'ayah'] },
