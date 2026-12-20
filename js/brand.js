@@ -125,7 +125,7 @@ export const TOOLS = [
   { label: 'أسماء', route: '/names', img: 'icon-names.jpg' },
   { label: 'الرقية', route: '/sec/ruqya', img: 'icon-ruqya.jpg' },
   { label: 'رياض', route: '/riyad', img: 'icon-hikma.jpg' },
-  { label: 'إذاعة القرآن', route: '/soon/radio', img: 'icon-quran.jpg' },
+  { label: 'إذاعة القرآن', route: '/radio', icon: 'radio' },
   { label: 'بنك', route: '/hadith', img: 'icon-hikma.jpg' },
   { label: 'الفقه', route: '/fiqh', img: 'icon-fiqh.jpg' },
   { label: 'سمع لي', route: '/soon/sameli', icon: 'headphones' },

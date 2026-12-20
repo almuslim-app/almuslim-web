@@ -5,7 +5,7 @@
  * الذاكرة أولًا. بعد التثبيت لا يخرج أي طلب إلى الشبكة.
  */
 
-const VERSION = 'almuslim-web-4e046182bd';
+const VERSION = 'almuslim-web-cc3253a6f8';
 
 const ASSETS = [
   "assets/art/app-icon.jpg",
@@ -108,6 +108,7 @@ const ASSETS = [
   "js/screens/qibla.js",
   "js/screens/quiz.js",
   "js/screens/quran.js",
+  "js/screens/radio.js",
   "js/screens/riyad.js",
   "js/screens/section.js",
   "js/screens/sections.js",

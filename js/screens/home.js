@@ -25,6 +25,7 @@ import {
 import { icon, qs, qsa, toast, openSheet, haptic } from '../ui.js';
 import { LOGO, TOOLS, BRAND } from '../brand.js';
 import { ayahOfDay, hadithOfDay } from '../daily.js';
+import { VERSION } from './about.js';
 
 function pad(n) {
   return toArabic(String(n).padStart(2, '0'));
@@ -205,13 +206,22 @@ export async function mount(root, params, ctx) {
       </section>
 
       <div class="hsec"><div class="hsec__title">المزيد</div></div>
-      <button class="bigcard bg-stars" data-route="/about" style="margin-top:0">
-        <span class="bigcard__ic">${icon('info')}</span>
+      <button class="bigcard bg-mosque" data-route="/radio" style="margin-top:0">
+        <span class="bigcard__ic">${BRAND.radio}</span>
         <span>
-          <span class="bigcard__t">عن التطبيق</span>
-          <span class="bigcard__s">AL MUSLIM • ABO FARES — v1.0.17</span>
+          <span class="bigcard__t">إذاعة القرآن الكريم</span>
+          <span class="bigcard__s">بث مباشر من محطات القرآن الكريم</span>
         </span>
         <span class="bigcard__go">${icon('chevron')}</span>
+      </button>
+      <button class="bigcard about-home-card" data-route="/about" aria-label="عن التطبيق، الإصدار ${VERSION}">
+        <span class="about-home-card__logo"><img src="assets/art/logo-wide.png" alt=""></span>
+        <span class="about-home-card__name">المسلم</span>
+        <span class="about-home-card__sub">AL MUSLIM • ABO FARES</span>
+        <span class="about-home-card__footer">
+          <span class="about-home-card__version">الإصدار <b>v${VERSION}</b></span>
+          <span class="about-home-card__cta">عن التطبيق ${icon('chevron')}</span>
+        </span>
       </button>
     </div>
   </div>`;

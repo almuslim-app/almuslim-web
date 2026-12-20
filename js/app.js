@@ -31,6 +31,7 @@ import * as Day from './screens/day.js';
 import * as Companion from './screens/companion.js';
 import * as Breathe from './screens/breathe.js';
 import * as About from './screens/about.js';
+import * as Radio from './screens/radio.js';
 import * as Sections from './screens/sections.js';
 import * as Stub from './screens/stub.js';
 import * as Tafsir from './screens/tafsir.js';
@@ -57,6 +58,7 @@ const ROUTES = [
   { re: /^\/companion\/?$/, mod: Companion, tab: 'home' },
   { re: /^\/breathe\/?$/, mod: Breathe, tab: 'home' },
   { re: /^\/about\/?$/, mod: About, tab: null },
+  { re: /^\/radio\/?$/, mod: Radio, tab: null },
   { re: /^\/sections\/?$/, mod: Sections, tab: null },
   { re: /^\/quran\/?$/, mod: Quran, tab: 'quran' },
   { re: /^\/quran\/(\d+)(?:\/(\d+))?\/?$/, mod: Quran, fn: 'mountReader', tab: 'quran', params: ['surah', 'ayah'] },
