@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المسلم — رفيقك اليومي في طاعة الله</title>
+<meta name="description" content="القرآن والتفسير، الأذكار والسبحة، الختمة اليومية، الفقه، القبلة ومواقيت الصلاة، الرقية وأسماء الله الحسنى — يعمل دون إنترنت، بلا إعلانات.">
+<meta name="theme-color" content="#0A3527">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="المسلم">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/amiri-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/amiri-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/v2.css">
+  <link rel="stylesheet" href="css/library.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <div class="splash__arch"></div>
+  <div class="splash__emblem" id="splash-emblem"><img src="assets/art/logo-wide.png" alt="المسلم" style="width:74%;max-width:230px"></div>
+  <div class="splash__title" style="display:none">المسلم</div>
+  <div class="splash__site" id="splash-site"></div>
+  <script type="module">
+    import { SITE_LABEL } from './js/brand.js';
+    const el = document.getElementById('splash-site');
+    if (el) el.textContent = SITE_LABEL;
+  </script>
+  <div class="splash__tag">رفيقك اليومي في طاعة الله</div>
+  <div class="splash__bar"><i></i></div>
+  <div class="splash__note">الدخول مباشرة بدون حساب</div>
+  <div class="splash__foot">كل ما يحتاجه المسلم في تطبيق واحد</div>
+</div>
+<div class="app" id="app" role="main"></div>
+<nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
+<div class="sheet-root" id="sheet-root"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;text-align:center">يحتاج هذا التطبيق إلى تشغيل JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
