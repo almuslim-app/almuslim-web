@@ -203,6 +203,16 @@ export async function mount(root, params, ctx) {
           <button data-share="hadith">${icon('share')}مشاركة</button>
         </div>
       </section>
+
+      <div class="hsec"><div class="hsec__title">المزيد</div></div>
+      <button class="bigcard bg-stars" data-route="/about" style="margin-top:0">
+        <span class="bigcard__ic">${icon('info')}</span>
+        <span>
+          <span class="bigcard__t">عن التطبيق</span>
+          <span class="bigcard__s">AL MUSLIM • ABO FARES — v1.0.17</span>
+        </span>
+        <span class="bigcard__go">${icon('chevron')}</span>
+      </button>
     </div>
   </div>`;
 
