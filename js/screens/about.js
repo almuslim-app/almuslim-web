@@ -27,7 +27,7 @@ export async function mount(root, params, ctx) {
 
     <div class="about-card" style="margin-top:18px">${RIGHTS}</div>
 
-    <a class="btn btn--ghost" href="https://almuslim-app.github.io/al-muslim-app/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;width:100%;margin-top:12px;text-decoration:none">نسخة الأندرويد — تحميل APK</a>
+    <a class="btn btn--ghost" href="https://almuslim-app.github.io/al-muslim-app/" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;width:100%;margin-top:12px;text-decoration:none">نسخة الأندرويد — تحميل APK</a>
 
     <div class="about-acts">
       <button data-yt>${icon('youtube')}يوتيوب</button>
