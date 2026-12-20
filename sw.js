@@ -5,7 +5,7 @@
  * الذاكرة أولًا. بعد التثبيت لا يخرج أي طلب إلى الشبكة.
  */
 
-const VERSION = 'almuslim-web-1f8c2d58e2';
+const VERSION = 'almuslim-web-c817babd7f';
 
 const ASSETS = [
   "assets/art/app-icon.jpg",

@@ -336,13 +336,7 @@ export async function mount(root, params, ctx) {
     toast(failed === 0 ? 'تم تحميل كل المحتوى' : `تعذّر تحميل ${failed} ملفًا`);
   });
 
-  qs('[data-about]', root).addEventListener('click', () => {
-    openSheet({
-      title: 'عن المسلم',
-      note: 'رفيقك اليومي في طاعة الله: مواقيت محسوبة على جهازك، مصحف كامل مع التفسير الميسّر، كتب الحديث الستة، فقه، أذكار. بلا إعلانات، بلا تتبّع، بلا حسابات.',
-      options: [{ label: 'الإصدار 1.0.17' }],
-    });
-  });
+  qs('[data-about]', root).addEventListener('click', () => ctx.navigate('/about'));
 
   qs('[data-sources]', root).addEventListener('click', () => {
     openSheet({
