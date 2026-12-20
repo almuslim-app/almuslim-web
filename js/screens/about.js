@@ -34,7 +34,7 @@ export async function mount(root, params, ctx) {
       <button data-fb>${icon('facebook')}فيسبوك</button>
     </div>
 
-    <div class="about-ver">نسخة معاد بناؤها بعناية — ٢٠٢٦<br>الإصدار الحالي v${VERSION}<br>نسخة الويب — المحتوى من 1.0.17</div>
+    <div class="about-ver">نسخة من تطبيق المسلم — يشمل جميع المميزات وأكثر<br>الإصدار الحالي v${VERSION}<br>نسخة الويب — المحتوى من 1.0.17</div>
     <button class="btn btn--ghost" data-update style="width:100%;margin-top:10px">فحص الإصدار والتحديث</button>
   </div>`;
 
