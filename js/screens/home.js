@@ -25,7 +25,7 @@ import {
 import { icon, qs, qsa, toast, openSheet, haptic } from '../ui.js';
 import { LOGO, TOOLS, BRAND } from '../brand.js';
 import { ayahOfDay, hadithOfDay } from '../daily.js';
-import { VERSION } from './about.js';
+import { VERSION, fetchCurrentVersion } from './about.js';
 
 function pad(n) {
   return toArabic(String(n).padStart(2, '0'));
@@ -219,12 +219,20 @@ export async function mount(root, params, ctx) {
         <span class="about-home-card__name">المسلم</span>
         <span class="about-home-card__sub">AL MUSLIM • ABO FARES</span>
         <span class="about-home-card__footer">
-          <span class="about-home-card__version">الإصدار <b>v${VERSION}</b></span>
+          <span class="about-home-card__version">الإصدار <b data-home-version>v${VERSION}</b></span>
           <span class="about-home-card__cta">عن التطبيق ${icon('chevron')}</span>
         </span>
       </button>
     </div>
   </div>`;
+
+  const homeVersionLabel = root.querySelector('[data-home-version]');
+  const homeVersionCard = root.querySelector('.about-home-card');
+  fetchCurrentVersion().then((version) => {
+    if (!homeVersionLabel?.isConnected) return;
+    homeVersionLabel.textContent = `v${version}`;
+    homeVersionCard?.setAttribute('aria-label', `عن التطبيق، الإصدار ${version}`);
+  });
 
   /* --- الأحداث --- */
   const go = (path) => () => ctx.navigate(path);

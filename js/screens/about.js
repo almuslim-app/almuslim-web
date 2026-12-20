@@ -8,6 +8,18 @@ import { LOGO } from '../brand.js';
 export const VERSION = '1.0.17';
 const VERSION_URL = 'https://raw.githubusercontent.com/almuslim-app/al-muslim-app/main/version.json';
 
+export async function fetchCurrentVersion() {
+  try {
+    const response = await fetch(VERSION_URL, { cache: 'no-store' });
+    if (!response.ok) throw new Error('version unavailable');
+    const data = await response.json();
+    const version = typeof data.version === 'string' ? data.version.trim() : '';
+    return /^\d+\.\d+\.\d+$/.test(version) ? version : VERSION;
+  } catch {
+    return VERSION;
+  }
+}
+
 const RIGHTS = `تطوير وتصميم: ABO FARES © ٢٠٢٦ أسامة إبراهيم عبدالحكيم — جميع حقوق الملكية الفكرية لتطبيق «المسلم» محفوظة: الكود والتصميم والهوية والمحتوى الأصلي مملوك لصاحبه فقط والمشار إليه أسامة إبراهيم عبدالحكيم، وضُع هذا التطبيق صدقة جارية مجانية لوجه الله تعالى، بلا إعلانات. يُسمح بالنشر والمشاركة المجانية، ويُمنع البيع أو الاستغلال التجاري أو نسبة العمل إلى غير صاحبه. تقبّلها الله منا ومن عاوننا على نشرها.`;
 
 export async function mount(root, params, ctx) {
@@ -47,19 +59,10 @@ export async function mount(root, params, ctx) {
     toast(`أنت على الإصدار v${currentVersion.value} — أحدث إصدار منشور`)
   );
 
-  // Fetch the live release version only while About is open. The local value stays visible if unavailable.
-  fetch(VERSION_URL, { cache: 'no-store' })
-    .then((response) => {
-      if (!response.ok) throw new Error('version unavailable');
-      return response.json();
-    })
-    .then((data) => {
-      const version = typeof data.version === 'string' ? data.version.trim() : '';
-      if (!/^\d+\.\d+\.\d+$/.test(version)) return;
-      currentVersion.value = version;
-      const label = root.querySelector('[data-current-version]');
-      if (label) label.textContent = version;
-    })
-    .catch(() => {});
+  fetchCurrentVersion().then((version) => {
+    currentVersion.value = version;
+    const label = root.querySelector('[data-current-version]');
+    if (label) label.textContent = version;
+  });
   return {};
 }
