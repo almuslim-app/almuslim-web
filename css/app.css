@@ -123,9 +123,10 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; direction: ltr; }
 
 body {
+  direction: rtl;
   margin: 0;
   min-height: 100dvh;
   background: var(--bg);
@@ -172,8 +173,9 @@ input { font: inherit; color: inherit; }
   position: relative;
   z-index: 1;
   max-width: 460px;
+  --app-gutter: clamp(12px, 4.5vw, 18px);
   margin-inline: auto;
-  padding: 0 18px calc(var(--tabbar-h) + 34px + env(safe-area-inset-bottom));
+  padding: 0 var(--app-gutter) calc(var(--tabbar-h) + 34px + env(safe-area-inset-bottom));
   min-height: 100dvh;
 }
 
